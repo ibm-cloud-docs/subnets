@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2022
-lastupdated: "2022-07-01"
+  years: 2022, 2026
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding network protection
+# Protecting your cloud infrastructure: Understanding network protection
 {: #understanding-network-protect}
 
-The network protection methods explained here are to protect IBM data centers, and are not to be regarded as a specific customer service. As such, network protection is not available for use as a DDoS mitigation protection service, and its enablement cannot be requested for personal use. For DDoS protection for your internet-facing workloads, consider [{{site.data.keyword.cis_full}}](/catalog/services/internet-services). 
+The network protection methods explained here are to protect IBM data centers, and are not to be regarded as a specific customer service. As such, network protection is not available for use as a DDoS mitigation protection service, and its enablement cannot be requested for personal use. For DDoS protection for your internet-facing workloads, consider [{{site.data.keyword.cis_full}}](/catalog/services/internet-services).
 {: note}
 
 For more information about personal services available to you to further protect your infrastructure, contact your IBM Sales representative to discuss your options.

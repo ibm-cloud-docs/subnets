@@ -2,7 +2,7 @@
 
 copyright:
   years: 1994, 2026
-lastupdated: "2026-08-26"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -13,10 +13,11 @@ subcollection: subnets
 {{site.data.keyword.attribute-definition-list}}
 
 
-# Ordering secondary subnets and global IP addresses
+# Ordering secondary subnets and global IP addresses on {{site.data.keyword.cloud_notm}}
 {: #order-subnets}
 
 Secondary subnets provide additional, independent IP addresses for your compute resources.
+{: shortdesc}
 
 ## Before you begin
 {: #before-you-order}

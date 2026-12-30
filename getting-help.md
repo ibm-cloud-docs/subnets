@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting help and support for subnets
+# Resolving subnet issues: Support and resources in {{site.data.keyword.cloud_notm}}
 {: #gettinghelp-subnets}
 
 If you experience an issue or have questions when using subnets, you can use the following resources before you open a support case.

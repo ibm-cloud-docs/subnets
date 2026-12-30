@@ -2,7 +2,7 @@
 
 copyright:
   years: 1994, 2026
-lastupdated: "2026-08-26"
+lastupdated: "2026-12-30"
 
 keywords: subnets
 
@@ -12,7 +12,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting started with subnets and IPs
+# Getting started with {{site.data.keyword.cloud_notm}} subnets and IP addresses
 {: #getting-started}
 
 {{site.data.keyword.cloud}} offers three types of subnets, with each type providing IP addresses to resources in different ways. A brief description of their capabilities and distinct lifecycles follows.
