@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 1994, 2024
-lastupdated: "2024-10-30"
+  years: 1994, 2026
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Viewing all subnets
+# Viewing all subnets in your {{site.data.keyword.cloud_notm}} account
 {: #view-all-subnets}
 {: help}
 {: support}

@@ -1,7 +1,7 @@
 ---
 copyright:
-  years: 1994, 2020
-lastupdated: "2020-10-27"
+  years: 1994, 2026
+lastupdated: "2026-12-30"
 
 keywords: 
 
@@ -11,7 +11,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using secondary subnets on self-hosted VMs
+# Configuring secondary subnets on self-hosted virtual machines in {{site.data.keyword.cloud_notm}}
 {: #use-secondary-subnets-self-hosted-vms}
 
 If you host your own virtual machines on the {{site.data.keyword.cloud}} network, you'll need secondary subnets to provide the instances with IP addresses. The following scenario shows a flexible way to provide your VMs IP addresses by using one or more virtual machine hosts, whether participating in clustered configurations or not.

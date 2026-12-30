@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 1994, 2024
-lastupdated: "2024-11-22"
+  years: 1994, 2026
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Re-routing secondary subnets
+# Re-routing secondary subnets in {{site.data.keyword.cloud_notm}}
 {: #re-routing-secondary-subnets}
 
 You can re-route the secondary subnets that are assigned to your account on the **Subnets** page. For instance, you can:

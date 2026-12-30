@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-26"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Registering with the Regional Internet Registry
+# Registering subnets with the Regional Internet Registry in {{site.data.keyword.cloud_notm}} classic
 {: #rir}
 
 Support for the Classic Regional Internet Registry (RIR) will be deprecated on 14 March 2024 and you will no longer be able to make changes to RIR information for IBM Cloud Classic-owned public subnets. If you want to continue using your own custom RIR information, you must purchase public IP addresses and bring them to the IBM Cloud Classic platform. For more information, see [Customer-owned subnets for Classic](/docs/subnets?topic=subnets-customer-owned-subnets).

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-26"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Customer-owned subnets for Classic
+# Using customer-owned public subnets on {{site.data.keyword.cloud_notm}} classic
 {: #customer-owned-subnets}
 
 This topic explains how to use your own _public_ IP addresses on the IBM Cloud Classic platform. If you are looking for how to use your own _private_ IP addresses on the IBM Cloud Classic platform, see [Bring Your Own IP Address](/docs/solution-tutorials?topic=solution-tutorials-byoip).

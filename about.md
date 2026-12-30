@@ -2,7 +2,7 @@
 
 copyright:
   years: 1994, 2026
-lastupdated: "2026-06-09"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About subnets and IPs
+# Understanding subnets and IP addresses in {{site.data.keyword.cloud_notm}} infrastructure
 {: #about-subnets-and-ips}
 
 {{site.data.keyword.cloud}} has specific terminology for the types and uses of subnets. Knowing their intended use helps you understand how best to use them in your cloud infrastructure.

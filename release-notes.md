@@ -2,7 +2,7 @@
 
 copyright:
   years: 2021, 2026
-lastupdated: "2026-08-26"
+lastupdated: "2026-12-30"
 
 keywords:
 subcollection: subnets
@@ -11,7 +11,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Release notes for subnets and IPs
+# Latest updates to {{site.data.keyword.cloud_notm}} subnets and IP addresses: Release notes
 {: #release-notes-subnets}
 
 Use these release notes to learn about the latest updates to subnets and IPs that are grouped by date.

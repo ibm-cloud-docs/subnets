@@ -13,36 +13,54 @@ toc:
   - navgroup:
       id: learn
       topics:
-      - getting-started.md
-      - about.md
-      - release-notes.md
+      - topic: getting-started.md
+        navtitle: Getting started
+      - topic: about.md
+        navtitle: About subnets and IPs
+      - topic: release-notes.md
+        navtitle: Release notes
   - navgroup:
       id: howto
       topics:
-      - order-subnets.md
-      - subnets-screen.md
-      - subnet-details.md
-      - edit-notes.md
-      - route-subnet.md
-      - use-secondary-self-hosted-vms.md
-      - cancel-subnets.md
+      - topic: order-subnets.md
+        navtitle: Ordering secondary subnets and global IPs
+      - topic: subnets-screen.md
+        navtitle: Viewing all subnets
+      - topic: subnet-details.md
+        navtitle: Viewing subnet details
+      - topic: edit-notes.md
+        navtitle: Editing notes
+      - topic: route-subnet.md
+        navtitle: Re-routing secondary subnets
+      - topic: use-secondary-self-hosted-vms.md
+        navtitle: Using secondary subnets on self-hosted VMs
+      - topic: cancel-subnets.md
+        navtitle: Canceling subnets
       - topicgroup:
           label: Managing global IPs
           topics:
-          - manage-global-ip.md
-          - route-global-ip-to-device.md
-      - terraform.md
+          - topic: manage-global-ip.md
+            navtitle: Working with global IPs
+          - topic: route-global-ip-to-device.md
+            navtitle: Routing global IPs to devices
+      - topic: terraform.md
+        navtitle: Setting up Terraform
   - navgroup:
       id: reference
       topics:
-      - customer-owned-subnets.md
-      - rir-tool.md
+      - topic: customer-owned-subnets.md
+        navtitle: Customer-owned subnets for Classic
+      - topic: rir-tool.md
+        navtitle: Registering with the RIR
       - link:
           label: Terraform reference
           href: https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs/resources/subnet
   - navgroup:
       id: help
       topics:
-      - faq.md
-      - network-protection.md
-      - getting-help.md
+      - topic: faq.md
+        navtitle: FAQs
+      - topic: network-protection.md
+        navtitle: Understanding network protection
+      - topic: getting-help.md
+        navtitle: Getting help and support

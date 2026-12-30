@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 1994, 2025
-lastupdated: "2025-07-25"
+  years: 1994, 2026
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ
+# Subnet and IP address FAQs for {{site.data.keyword.cloud_notm}}
 {: #faq}
 
 Have a question about subnets or global IPs? Review frequently asked questions, which provide answers to provisioning concerns, application access, and other common inquiries.

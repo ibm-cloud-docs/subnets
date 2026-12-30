@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2024
-lastupdated: "2024-10-30"
+  years: 2020, 2026
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Canceling subnets
+# Canceling secondary subnets in {{site.data.keyword.cloud_notm}}
 {: #canceling-subnets}
 
 If you no longer require a secondary subnet, follow these steps to cancel it:

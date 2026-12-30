@@ -2,7 +2,7 @@
 
 copyright:
   years: 1994, 2026
-lastupdated: "2026-08-26"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: subnets
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Viewing subnet details
+# Viewing subnet details and associated IP addresses in {{site.data.keyword.cloud_notm}}
 {: #view-subnet-details}
 {: help}
 {: support}
